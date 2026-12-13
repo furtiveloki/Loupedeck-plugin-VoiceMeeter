@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.1.1](https://github.com/furtiveloki/Loupedeck-plugin-VoiceMeeter/compare/v5.1.0...v5.1.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** check the draft release in the attach job, not ci-passed ([088092e](https://github.com/furtiveloki/Loupedeck-plugin-VoiceMeeter/commit/088092ee085e041759bec57f37491059c4f0fbb0))
+* **manifest:** require Logi Plugin Service 6.4.0, which runs .NET 10 plugins ([e0ac10c](https://github.com/furtiveloki/Loupedeck-plugin-VoiceMeeter/commit/e0ac10c7b4416c213d3c5c9a9be21daeb6a349bc))
+
 ## [5.1.0](https://github.com/furtiveloki/Loupedeck-plugin-VoiceMeeter/compare/v4.3.1...v5.1.0) (2026-12-13)
 
 ### Features
