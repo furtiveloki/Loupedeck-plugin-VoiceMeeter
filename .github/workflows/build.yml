@@ -26,13 +26,11 @@ jobs:
         with:
           persist-credentials: false
 
-      # .NET 10 builds the plugin; LogiPluginTool is a .NET 8 tool pinned with rollForward off
+      # .NET 10 builds the plugin and runs LogiPluginTool (a net10.0 tool since 6.5, pinned with rollForward off)
       - name: Setup .NET
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: |
-            8.0.x
-            10.0.x
+          dotnet-version: 10.0.x
 
       - name: Install PluginApi.dll
         uses: ./.github/actions/install-pluginapi
